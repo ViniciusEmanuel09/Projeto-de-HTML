@@ -1,0 +1,163 @@
+/*Menu/*
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background: rgb(34, 34, 34);
+    padding-top: 100px; /* ajuste de acordo com a altura do header */
+
+
+header{
+    justify-content: start;
+    align-content: start;
+    display: flex;
+    gap: 20px; /* espaço entre os links */ 
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;      /* ocupa toda a largura */
+    background: #111; /* cor de fundo (importante pra não ficar transparente) */
+    color: white;
+    padding: 15px;
+    z-index: 1000;    /* fica na frente do conteúdo */
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#Netflix{
+    color: purple;
+    border: 2px;
+    padding: 14px;
+    margin: 0px;
+    justify-content: start;
+}
+.Seleção{
+    background: rgb(62, 62, 62);
+    color: black;
+    justify-content: Start;
+    width: 70px;
+    height: 25px;
+    border: 2px solid #111;
+    padding: 9px;
+    margin: 1px;
+}
+.Ícone {
+    width: 15px;
+    height: 15px;
+}
+.Seleção .Ícone{
+    border: 2px solid #111;
+    padding: 5px;
+    margin: px;
+    justify-content: start;
+}
+
+form{
+    background: rgb(62, 62, 62);
+    width: 190px;
+    height: 20px;
+    border: 2px solid #111;
+    padding: 12px;
+    margin: 1px;
+    justify-content: start;
+}
+
+input, button{
+    color: black;
+    background: rgb(62, 62, 62);
+    justify-content: start;
+
+}
+
+p{
+    color: white;
+}
+h1{color: purple;
+}
+
+a{
+    text-decoration: none;
+    color: purple;
+}
+
+img{
+    
+    height: auto;      /* mantém a proporção */
+    border-radius: 15px; /* arredonda as bordas */
+}
+
+
+/*Filme/Série Modelo/*
+
+
+
+
+#Container{
+    display: grid;
+    grid-template-columns: auto;
+    display: flex;
+}
+
+#ImagemModelo{
+    padding: 5px;
+    
+}
+#Info{
+    padding: 50px;
+}
+
+#Titulo{
+    font-size: 55px;
+    margin: 0px 0px 15px;
+}
+
+.Texto{
+    padding: 20px;
+    font-size: 20px;
+}
+
+.Botao{
+    font-size: 15px;
+    padding: 7px;
+    background: rgb(62, 62, 62);
+    color: black;
+    justify-content: Start;
+    width: 70px;
+    height: 25px;
+    border: 2px solid #111;
+    margin: 0px 0px;
+}
+
+
+
+
+/*Rodapé/*
+footer{
+    background: #111;
+    text-align: center;
+    padding: 10px;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    grid-template-columns: auto;
+    gap: 20px
+    
+    
+}
+
+#Políticas{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    column-gap: 180px;
+    
+}
+.Termos{
+    background: #111;
+    
+}
